@@ -7,9 +7,9 @@
 typedef char* str;
 
 struct __attribute__((packed)) string_t {
-	size_t len;
-	size_t cap;
-	char s[];
+    size_t len;
+    size_t cap;
+    char s[];
 };
 
 size_t str_len(const char* s);
