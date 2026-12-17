@@ -2,7 +2,7 @@
 #include "strlib.h"
 
 int main(void) {
-    str s = str_new("a minecraftr\n world...");
+    str s = str_new("😀 a minecraftr\n world...");
     s = str_concat(s, ".....");
     printf("%s\n", s);
 
